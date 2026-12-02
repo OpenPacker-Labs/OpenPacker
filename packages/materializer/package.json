@@ -34,7 +34,7 @@
     "@openpacker/project-io": "0.0.1-alpha.1"
   },
   "devDependencies": {
-    "@types/node": "26.6.6"
+    "@types/node": "26.6.11"
   },
   "repository": {
     "type": "git",
