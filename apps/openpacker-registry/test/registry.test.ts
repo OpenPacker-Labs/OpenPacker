@@ -1481,28 +1481,32 @@ describe('key lifecycle', () => {
       },
       false,
     );
+    const [firstPayload, secondPayload] = await Promise.all([
+      rotationFrom(
+        'alpha-1',
+        keys.leaf!,
+        'alpha-next-1',
+        keys.root!,
+        '2026-08-10T00:00:00.000Z',
+      ),
+      rotationFrom(
+        'alpha-2',
+        keys.log!,
+        'alpha-next-2',
+        keys.root!,
+        '2026-08-10T00:00:00.000Z',
+      ),
+    ]);
     const [first, second] = await Promise.all([
       app.inject({
         method: 'POST',
         url: '/v1/keys/rotations',
-        payload: await rotationFrom(
-          'alpha-1',
-          keys.leaf!,
-          'alpha-next-1',
-          keys.root!,
-          '2026-08-10T00:00:00.000Z',
-        ),
+        payload: firstPayload,
       }),
       app.inject({
         method: 'POST',
         url: '/v1/keys/rotations',
-        payload: await rotationFrom(
-          'alpha-2',
-          keys.log!,
-          'alpha-next-2',
-          keys.root!,
-          '2026-08-10T00:00:00.000Z',
-        ),
+        payload: secondPayload,
       }),
     ]);
     expect([first.statusCode, second.statusCode].sort()).toEqual([201, 429]);
