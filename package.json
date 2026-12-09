@@ -60,8 +60,8 @@
     "dev:shell": "node scripts/dev-shell.mjs"
   },
   "overrides": {
-    "glob": "14.0.3",
-    "minimatch": "11.0.9"
+    "glob": "14.0.9",
+    "minimatch": "11.0.12"
   },
   "devDependencies": {
     "@oxlint/plugins": "^1.95.0",
