@@ -41,7 +41,7 @@
     "@microsoft/mxc-sdk": "1.2.0"
   },
   "devDependencies": {
-    "@types/node": "26.6.11"
+    "@types/node": "26.6.12"
   },
   "repository": {
     "type": "git",
