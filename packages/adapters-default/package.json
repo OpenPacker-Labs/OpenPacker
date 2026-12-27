@@ -45,7 +45,7 @@
   "devDependencies": {
     "@openpacker/materializer": "0.0.1-alpha.1",
     "@openpacker/packslip-testkit": "0.0.1-alpha.1",
-    "@types/node": "26.6.11"
+    "@types/node": "26.6.12"
   },
   "repository": {
     "type": "git",

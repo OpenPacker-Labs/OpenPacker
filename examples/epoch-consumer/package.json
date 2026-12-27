@@ -31,8 +31,8 @@
   },
   "devDependencies": {
     "@openpacker/openpackerd": "0.0.1-alpha.1",
-    "@pact-foundation/pact": "17.1.4",
-    "@types/node": "26.6.11",
-    "playwright": "1.65.2"
+    "@pact-foundation/pact": "17.1.6",
+    "@types/node": "26.6.12",
+    "playwright": "1.66.1"
   }
 }
